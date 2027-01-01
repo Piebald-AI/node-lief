@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-// Copyright 2025-2026 Piebald LLC
+// Copyright 2025-2027 Piebald LLC
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.

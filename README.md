@@ -116,4 +116,4 @@ LIEF.logging.enable();
 
 ## License
 
-[Apache-2.0](LICENSE) © 2025-2026 Piebald LLC
+[Apache-2.0](LICENSE) © 2025-2027 Piebald LLC
